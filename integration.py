@@ -16,7 +16,7 @@ lable_name.pack(pady=(10,5))
 entry_name = tk.Entry(root,width=25)
 entry_name.pack()
 
-def print_student():
+def print_student(gi):
     student_id = entry_id.get()
     student_name = entry_name.get()
 
@@ -55,6 +55,6 @@ botton_overview=tk.Button(root, text='Overview',command=overview_student)
 botton_overview.pack(pady=25)
     
 
-
+print("hello world")
 
 root.mainloop()
